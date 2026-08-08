@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Person Room Tracker",
+        "description": "Track one person's room from occupancy sensors.",
+        "data": {
+          "name": "Person name",
+          "person_entity": "Home/away entity (optional)",
+          "holdover_seconds": "Hold last room after clear (seconds)"
+        }
+      },
+      "room": {
+        "title": "Add a room",
+        "description": "Map a room name to one or more occupancy / motion sensors.",
+        "data": {
+          "room_name": "Room name",
+          "occupancy_entities": "Occupancy sensors",
+          "add_another": "Add another room"
+        }
+      }
+    },
+    "error": {
+      "invalid_room": "Room name and at least one sensor are required.",
+      "no_sensors": "Select at least one occupancy sensor."
+    },
+    "abort": {
+      "already_configured": "This person is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "description": "Update home/away entity and holdover. Enable rebuild to re-enter rooms.",
+        "data": {
+          "person_entity": "Home/away entity (optional)",
+          "holdover_seconds": "Hold last room after clear (seconds)",
+          "rebuild_rooms": "Rebuild room list"
+        }
+      },
+      "room": {
+        "title": "Add a room",
+        "description": "Map a room name to occupancy sensors.",
+        "data": {
+          "room_name": "Room name",
+          "occupancy_entities": "Occupancy sensors",
+          "add_another": "Add another room"
+        }
+      }
+    },
+    "error": {
+      "invalid_room": "Room name and at least one sensor are required."
+    }
+  }
+}

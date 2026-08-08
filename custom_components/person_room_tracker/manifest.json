@@ -1,0 +1,10 @@
+{
+  "domain": "person_room_tracker",
+  "name": "Person Room Tracker",
+  "codeowners": ["@christophe"],
+  "config_flow": true,
+  "documentation": "https://github.com/christophe/person_room_tracker",
+  "iot_class": "calculated",
+  "integration_type": "helper",
+  "version": "1.0.0"
+}

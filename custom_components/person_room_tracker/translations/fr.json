@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Person Room Tracker",
+        "description": "Suivre la pièce d'une personne à partir de capteurs d'occupation.",
+        "data": {
+          "name": "Nom de la personne",
+          "person_entity": "Entité home/away (optionnel)",
+          "holdover_seconds": "Conserver la dernière pièce après clear (secondes)"
+        }
+      },
+      "room": {
+        "title": "Ajouter une pièce",
+        "description": "Associer un nom de pièce à un ou plusieurs capteurs d'occupation / mouvement.",
+        "data": {
+          "room_name": "Nom de la pièce",
+          "occupancy_entities": "Capteurs d'occupation",
+          "add_another": "Ajouter une autre pièce"
+        }
+      }
+    },
+    "error": {
+      "invalid_room": "Le nom de la pièce et au moins un capteur sont requis.",
+      "no_sensors": "Sélectionnez au moins un capteur d'occupation."
+    },
+    "abort": {
+      "already_configured": "Cette personne est déjà configurée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "description": "Mettre à jour l'entité home/away et le holdover. Activez la reconstruction pour ressaisir les pièces.",
+        "data": {
+          "person_entity": "Entité home/away (optionnel)",
+          "holdover_seconds": "Conserver la dernière pièce après clear (secondes)",
+          "rebuild_rooms": "Reconstruire la liste des pièces"
+        }
+      },
+      "room": {
+        "title": "Ajouter une pièce",
+        "description": "Associer un nom de pièce à des capteurs d'occupation.",
+        "data": {
+          "room_name": "Nom de la pièce",
+          "occupancy_entities": "Capteurs d'occupation",
+          "add_another": "Ajouter une autre pièce"
+        }
+      }
+    },
+    "error": {
+      "invalid_room": "Le nom de la pièce et au moins un capteur sont requis."
+    }
+  }
+}
